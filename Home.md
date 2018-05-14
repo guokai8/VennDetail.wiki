@@ -34,7 +34,6 @@ get(res,"A"); #get sets unique in A
 detail(res); #show detail for groups 
 dplot(res); #make a detail barplot
 ```
-** PS: For five-way venndiagram, the package just support extract all shared, unique and four group shared part.
 
 ## Contact information
 
